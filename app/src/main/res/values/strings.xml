@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">Bedtime Calculator</string>
+    <string name="app_tagline">Pick a wake-up time to see good bedtimes, or a bedtime to see good wake-up times, based on sleep cycles.</string>
+    <string name="donation_url">https://ko-fi.com/leodavidai</string>
+    <string name="source_url">https://github.com/turhe123/easy-bedtime-planner</string>
+</resources>

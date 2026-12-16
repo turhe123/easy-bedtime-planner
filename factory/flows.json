@@ -1,0 +1,93 @@
+{
+  "_comment": "BUILDER-OWNED. Steps the factory replays on the emulator. Each flow starts from a fresh launch. Step kinds: tap (visible text or content description), type (text into the focused field), back, wait_for (text must appear), shot (screenshot name, max 4 across all flows).",
+  "flows": [
+    {
+      "name": "wake",
+      "steps": [
+        {
+          "wait_for": "Set Time"
+        },
+        {
+          "tap": "Wake Up At"
+        },
+        {
+          "tap": "Set Time"
+        },
+        {
+          "wait_for": "7:00 AM"
+        },
+        {
+          "tap": "+15 min"
+        },
+        {
+          "tap": "+15 min"
+        },
+        {
+          "wait_for": "7:30 AM"
+        },
+        {
+          "tap": "OK"
+        },
+        {
+          "wait_for": "10:15 PM"
+        },
+        {
+          "wait_for": "9 hours of sleep"
+        },
+        {
+          "shot": "01-wake-results"
+        }
+      ]
+    },
+    {
+      "name": "bed",
+      "steps": [
+        {
+          "tap": "Go To Bed At"
+        },
+        {
+          "tap": "Set Time"
+        },
+        {
+          "wait_for": "11:00 PM"
+        },
+        {
+          "tap": "OK"
+        },
+        {
+          "wait_for": "6:45 AM"
+        },
+        {
+          "wait_for": "7.5 hours of sleep"
+        },
+        {
+          "shot": "02-bed-results"
+        },
+        {
+          "tap": "How It Works"
+        },
+        {
+          "wait_for": "About Sleep"
+        },
+        {
+          "shot": "03-how-it-works"
+        },
+        {
+          "tap": "Back to calculator"
+        },
+        {
+          "tap": "Minutes to fall asleep"
+        },
+        {
+          "type": "0"
+        },
+        {
+          "wait_for": "Enter 0 to 60"
+        },
+        {
+          "shot": "04-validation"
+        }
+      ]
+    }
+  ]
+}
